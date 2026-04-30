@@ -1,0 +1,51 @@
+@import "tailwindcss";
+@import "react-day-picker/style.css";
+
+@theme {
+  --color-sand-50: #fbf8f3;
+  --color-sand-100: #f3ecde;
+  --color-sand-200: #e7dac0;
+  --color-sand-300: #d6c197;
+  --color-sand-500: #a88a4f;
+  --color-sand-700: #6e5728;
+
+  --color-tide-50: #eef6f7;
+  --color-tide-100: #d4e8eb;
+  --color-tide-300: #7ab2bc;
+  --color-tide-500: #2f7782;
+  --color-tide-700: #1c4f57;
+  --color-tide-900: #0d2c32;
+
+  --color-ink: #1b1f23;
+
+  --font-display: "Fraunces", "Georgia", ui-serif, serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+html, body {
+  background: var(--color-sand-50);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+  letter-spacing: -0.01em;
+}
+
+/* react-day-picker tweaks to match the site palette */
+.rdp-root {
+  --rdp-accent-color: var(--color-tide-700);
+  --rdp-accent-background-color: var(--color-tide-100);
+  --rdp-day-height: 2.5rem;
+  --rdp-day-width: 2.5rem;
+  --rdp-font-family: var(--font-sans);
+}
+.rdp-day_button {
+  border-radius: 9999px;
+}
+.rdp-disabled {
+  text-decoration: line-through;
+  opacity: 0.45;
+}
