@@ -27,7 +27,7 @@ export const SITE = {
     "The open-plan living space flows into a marble-counter kitchen stocked for slow mornings or full dinner parties. Two king bedrooms — each with its own bath — sit at opposite ends of the apartment for maximum privacy when traveling with friends or family.",
     "A short walk takes you to the village, the farmers' market, and three of the best restaurants on the coast. The beach is two minutes down the boardwalk; the lighthouse path begins at the front door.",
   ],
-  email: "owner@example.com",
+  email: "lowtide.penthous@gmail.com",
   phone: "+1 (555) 010-0123",
   pricePerNight: 320,
   cleaningFee: 95,
